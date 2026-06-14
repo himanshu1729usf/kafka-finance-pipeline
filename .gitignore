@@ -1,0 +1,15 @@
+# Secrets - never commit encryption keys
+secret.key
+
+# Local "warehouse" database
+warehouse.db
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
